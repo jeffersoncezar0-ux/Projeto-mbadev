@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevClub MBA — Reciclagem para Profissionais de Tecnologia</title>
+    <meta name="description" content="DevClub MBA — MBA em Inteligência Artificial reconhecido pelo MEC. Recicle sua carreira com aulas práticas, projetos reais e mentoria. +25 mil alunos formados.">
+    <link rel="canonical" href="https://aulas.devclub.com.br/">
+    <meta property="og:title" content="DevClub MBA — Reciclagem para Profissionais de Tecnologia">
+    <meta property="og:description" content="MBA em Inteligência Artificial with certificação reconhecida pelo MEC. +25 mil alunos formados.">
+    <meta property="og:image" content="https://aulas.devclub.com.br/assets/og-devclub-mba.png">
+    <meta property="og:url" content="https://aulas.devclub.com.br/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="DevClub MBA — Reciclagem em IA">
+    <meta name="twitter:description" content="MBA em IA reconhecido pelo MEC. +25 mil alunos.">
+    <meta name="twitter:image" content="https://aulas.devclub.com.br/assets/og-devclub-mba.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" as="style">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "DevClub MBA em Inteligência Artificial",
+      "description": "MBA em IA com foco prático, reconhecido pelo MEC. Reciclagem profissional para a área de tecnologia.",
+      "provider": {
+        "@type": "Organization",
+        "name": "DevClub",
+        "sameAs": ["https://www.instagram.com/rodolfomorii", "https://www.linkedin.com/in/rodolfomori"]
+      }
+    }
+    </script>
+</head>
+<body>
+    <canvas id="galaxy-bg" aria-hidden="true"></canvas>
+    <canvas id="mouse-trail" aria-hidden="true"></canvas>
+    <a class="skip-link" href="#mainContent">Pular para o conteúdo</a>
+
+    <header>
+        <nav class="navbar liquid-glass" id="navbar" role="navigation" aria-label="Navegação principal">
+            <div class="nav-logo">
+                <span class="logo-icon" aria-hidden="true">⚡</span>
+                <span class="text-gradient-brand">DevClub MBA</span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#hero">Início</a>
+                <a href="#about">Sobre</a>
+                <a href="#history">História</a>
+                <a href="#testimonials">Depoimentos</a>
+                <a href="#ai-balloons">IAs</a>
+                <a href="#members" class="btn-cta">Área de Membros</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Alternar menu">
+                <span aria-hidden="true">☰</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="mainContent">
+        <section class="section hero" id="hero" aria-labelledby="heroTitle">
+            <div class="hero-content">
+                <div class="badge liquid-glass">🔄 Reciclagem Profissional Contínua</div>
+                <h1 class="hero-title" id="heroTitle">
+                    <span class="text-gradient-brand">DevClub</span><br>
+                    <span class="text-gradient-brand">MBA</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Fundado por <strong>Rodolfo Mori</strong>, o DevClub já transformou a vida de
+                    <strong class="highlight-green">+25 mil alunos</strong>. O MBA em Inteligência Artificial
+                    reconhecido pelo MEC leva sua carreira ao próximo nível.
+                </p>
+                <div class="hero-cta">
+                    <a href="https://aulas.devclub.com.br/comunidade" target="_blank" rel="noopener noreferrer" class="btn-primary" id="googleBtn" aria-label="Entrar com Google na área de membros">🚀 Entrar com Google</a>
+                    <a href="#" class="btn-secondary liquid-glass" id="videoBtn" aria-label="Assistir vídeo de apresentação do programa">▶ Conhecer o Programa</a>
+                </div>
+                <div class="hero-stats" role="list">
+                    <div class="stat-item liquid-glass" role="listitem">
+                        <span class="stat-number" data-target="25000">0</span>
+                        <span class="stat-label">Alunos Formados</span>
+                    </div>
+                    <div class="stat-item liquid-glass" role="listitem">
+                        <span class="stat-number" data-target="95">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Empregabilidade</span>
+                    </div>
+                    <div class="stat-item liquid-glass" role="listitem">
+                        <span class="stat-number" data-target="49">0</span><span class="stat-suffix">/5</span>
+                        <span class="stat-label">Avaliação</span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator" aria-hidden="true">
+                <span>Role para começar a jornada</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoCaption" aria-hidden="true">
+            <div class="video-modal-content liquid-glass-strong">
+                <button class="video-close" id="videoClose" aria-label="Fechar vídeo">✕</button>
+                <div class="video-wrapper">
+                    <iframe id="videoFrame" src="" frameborder="0" allowfullscreen title="Vídeo de apresentação do DevClub MBA"></iframe>
+                </div>
+                <p class="video-caption" id="videoCaption">Conheça nossa história — Rodolfo Mori</p>
+            </div>
+        </div>
+
+        <div class="confirm-modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" aria-hidden="true">
+            <div class="confirm-content liquid-glass-strong">
+                <div class="confirm-icon" aria-hidden="true">🔐</div>
+                <h3 id="confirmTitle">Direcionamento Seguro</h3>
+                <p>Você será redirecionado para a área de membros do DevClub.</p>
+                <p class="confirm-url">🔗 aulas.devclub.com.br/comunidade</p>
+                <p class="confirm-note">Sua autorização será solicitada pelo Google.</p>
+                <div class="confirm-buttons">
+                    <button class="btn-secondary liquid-glass" id="confirmCancel">Cancelar</button>
+                    <a href="https://aulas.devclub.com.br/comunidade" target="_blank" rel="noopener noreferrer" class="btn-primary" id="confirmGo">Continuar →</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="section about" id="about" aria-labelledby="aboutTitle">
+            <div class="section-content">
+                <h2 class="section-title" id="aboutTitle">O que é o <span class="text-gradient-brand">DevClub MBA</span>?</h2>
+                <p class="section-text">Rodolfo Mori foi <strong>ex-eletricista</strong> e se tornou <strong>Programador Sênior</strong>, trabalhando no Brasil e na Austrália. Sua jornada inspirou a criação do DevClub — uma escola que já formou mais de <strong>25 mil alunos</strong>.</p>
+                <p class="section-text">Como <strong>Embaixador OpenAI</strong>, Rodolfo lidera agora o DevClub MBA, um programa de reciclagem contínua focado em Inteligência Artificial, com certificação reconhecida pelo MEC.</p>
+                <div class="feature-grid">
+                    <div class="liquid-glass-card feature-card" data-ripple tabindex="0">
+                        <div class="feature-icon" aria-hidden="true">📚</div>
+                        <h3>+1.000 Aulas</h3>
+                        <p>Conteúdo do iniciante ao avançado, com foco total em prática</p>
+                    </div>
+                    <div class="liquid-glass-card feature-card" data-ripple tabindex="0">
+                        <div class="feature-icon" aria-hidden="true">💼</div>
+                        <h3>+100 Projetos Reais</h3>
+                        <p>Construa um portfólio profissional enquanto aprende</p>
+                    </div>
+                    <div class="liquid-glass-card feature-card" data-ripple tabindex="0">
+                        <div class="feature-icon" aria-hidden="true">🎓</div>
+                        <h3>MBA em IA</h3>
+                        <p>Pós-graduação reconhecida pelo MEC com certificação internacional</p>
+                    </div>
+                    <div class="liquid-glass-card feature-card" data-ripple tabindex="0">
+                        <div class="feature-icon" aria-hidden="true">🏢</div>
+                        <h3>Mercado Conectado</h3>
+                        <p>Alunos contratados por Nubank, iFood, Stone, Mercado Livre e mais</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section history" id="history" aria-labelledby="historyTitle">
+            <div class="section-content">
+                <h2 class="section-title" id="historyTitle">A <span class="text-gradient-brand">História</span> do DevClub</h2>
+                <p class="section-subtitle">Role verticalmente acompanhando cada marco da jornada</p>
+                <div class="history-vertical" id="historyVertical" role="region" aria-label="Linha do tempo do DevClub">
+                    <div class="timeline-line" aria-hidden="true"></div>
+                    <div class="timeline-item" data-station="0">
+                        <div class="timeline-marker liquid-glass-card" aria-hidden="true">⚡</div>
+                        <div class="timeline-content liquid-glass-card">
+                            <div class="station-era">Início</div>
+                            <h3>Da Elétrica à Programação</h3>
+                            <p>Rodolfo Mori era eletricista quando decidiu mudar sua vida. Migrou para a tecnologia e se tornou Programador Sênior, trabalhando no Brasil e na Austrália.</p>
+                            <a href="https://www.instagram.com/rodolfomorii/" target="_blank" rel="noopener noreferrer" class="station-link">Conheça nossa história →</a>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-station="1">
+                        <div class="timeline-marker liquid-glass-card" aria-hidden="true">🏫</div>
+                        <div class="timeline-content liquid-glass-card">
+                            <div class="station-era">Fundação</div>
+                            <h3>Nasce o DevClub</h3>
+                            <p>Com a missão de democratizar o ensino de programação, Rodolfo fundou o DevClub — uma escola focada em formar programadores prontos para o mercado.</p>
+                            <a href="https://www.youtube.com/@canaldevclub" target="_blank" rel="noopener noreferrer" class="station-link">Ver no YouTube →</a>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-station="2">
+                        <div class="timeline-marker liquid-glass-card" aria-hidden="true">📈</div>
+                        <div class="timeline-content liquid-glass-card">
+                            <div class="station-era">Crescimento</div>
+                            <h3>+25 Mil Alunos Transformados</h3>
+                            <p>O DevClub cresceu exponencialmente, formando mais de 25 mil alunos no Brasil e no mundo, com 95% de empregabilidade e nota 4.9/5.</p>
+                            <a href="https://www.devclub.com.br" target="_blank" rel="noopener noreferrer" class="station-link">Site oficial →</a>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-station="3">
+                        <div class="timeline-marker liquid-glass-card" aria-hidden="true">🤖</div>
+                        <div class="timeline-content liquid-glass-card">
+                            <div class="station-era">2026 — Hoje</div>
+                            <h3>MBA em Inteligência Artificial</h3>
+                            <p>Como Embaixador OpenAI, Rodolfo lança o DevClub MBA — pós-graduação em IA reconhecida pelo MEC, com certificações internacionais e foco em aplicação prática.</p>
+                            <a href="https://aulas.devclub.com.br/comunidade" target="_blank" rel="noopener noreferrer" class="station-link">Área de Membros →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials" id="testimonials" aria-labelledby="testimonialsTitle">
+            <div class="section-content">
+                <h2 class="section-title" id="testimonialsTitle">Depoimentos de <span class="text-gradient-brand">Alunos</span></h2>
+                <p class="section-subtitle">Histórias reais de transformação — direto do canal DevClub no YouTube</p>
+                <div class="video-testimonials-grid">
+                    <div class="video-testimonial-card liquid-glass-card">
+                        <div class="video-embed">
+                            <iframe src="https://www.youtube.com/embed/TCbKnTMHUp0" title="Histórias REAIS de Alunos que Mudaram de Vida com Programação" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="video-testimonial-info">
+                            <h3>Histórias Reais de Transformação</h3>
+                            <p>Depoimentos reais de pessoas comuns que mudaram completamente de vida aprendendo programação no DevClub.</p>
+                        </div>
+                    </div>
+                    <div class="video-testimonial-card liquid-glass-card">
+                        <div class="video-embed">
+                            <iframe src="https://www.youtube.com/embed/vR7-dRj0M0A" title="Régis Lima — Transição de Carreira para Programação" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="video-testimonial-info">
+                            <h3>Régis Lima — Transição de Carreira</h3>
+                            <p>Episódio do DevClub Podcast com a história de transição de carreira para a programação.</p>
+                        </div>
+                    </div>
+                    <div class="video-testimonial-card liquid-glass-card">
+                        <div class="video-embed">
+                            <iframe src="https://www.youtube.com/embed/NG8DEyDC7ng" title="Como eu faria transição de Carreira para Programação" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="video-testimonial-info">
+                            <h3>Transição de Carreira em 2026</h3>
+                            <p>Rodolfo Mori explica como fazer transição de carreira para programação saindo de qualquer profissão.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cascade-container" id="cascadeContainer" style="margin-top: 48px;">
+                    <div class="cascade-card liquid-glass-card" style="--cascade-delay: 0s">
+                        <div class="testimonial-avatar" aria-hidden="true">👨‍💻</div>
+                        <div class="testimonial-content">
+                            <p>"Migrei de backend para IA em 4 meses. O programa me deu base prática que nenhum curso tradicional oferecia. Hoje trabalho com Claude e GPT em produção."</p>
+                            <div class="testimonial-author"><strong>Carlos Mendes</strong><span>Engenheiro de Software @ Stone</span></div>
+                        </div>
+                    </div>
+                    <div class="cascade-card liquid-glass-card" style="--cascade-delay: 0.15s">
+                        <div class="testimonial-avatar" aria-hidden="true">👩‍💼</div>
+                        <div class="testimonial-content">
+                            <p>"O DevClub MBA me ajudou a aplicar IA no trabalho diário. Apresentei um projeto de automação com Gemini que economizou 30h/mês da minha equipe."</p>
+                            <div class="testimonial-author"><strong>Ana Carolina Souza</strong><span>Tech Lead @ Nubank</span></div>
+                        </div>
+                    </div>
+                    <div class="cascade-card liquid-glass-card" style="--cascade-delay: 0.3s">
+                        <div class="testimonial-avatar" aria-hidden="true">👨‍🚀</div>
+                        <div class="testimonial-content">
+                            <p>"Achei que sabia IA até entrar no DevClub. O conteúdo é direto ao ponto, atualizado e os mentores são incríveis. Recomendo para qualquer dev sério."</p>
+                            <div class="testimonial-author"><strong>Rafael Oliveira</strong><span>Full Stack @ iFood</span></div>
+                        </div>
+                    </div>
+                    <div class="cascade-card liquid-glass-card" style="--cascade-delay: 0.45s">
+                        <div class="testimonial-avatar" aria-hidden="true">👩‍💻</div>
+                        <div class="testimonial-content">
+                            <p>"Reciclei minhas skills em DevOps e cloud native. O MBA em IA me deu uma visão estratégica que mudou minha carreira. Promovida a SRE em 6 meses."</p>
+                            <div class="testimonial-author"><strong>Mariana Costa</strong><span>SRE @ Magalu</span></div>
+                        </div>
+                    </div>
+                    <div class="cascade-card liquid-glass-card" style="--cascade-delay: 0.6s">
+                        <div class="testimonial-avatar" aria-hidden="true">🧑‍💼</div>
+                        <div class="testimonial-content">
+                            <p>"O networking do DevClub vale mais que qualquer curso. Conheci meu sócio técnico aqui e juntos levantamos seed round de R$ 2M para nossa startup."</p>
+                            <div class="testimonial-author"><strong>Pedro Almeida</strong><span>CTO @ StartupTech</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section ai-section" id="ai-balloons" aria-labelledby="aiTitle">
+            <div class="section-content">
+                <h2 class="section-title" id="aiTitle">IAs que Você Vai <span class="text-gradient-brand">Dominar</span></h2>
+                <p class="section-subtitle">Clique nos balões 3D para acessar cada IA</p>
+                <div class="ai-balloons-container" id="aiBalloons">
+                    <a href="https://claude.ai" target="_blank" rel="noopener noreferrer" class="ai-balloon-link" style="--balloon-color:#d97706;--balloon-x:8%;--balloon-y:15%;--balloon-delay:0s" aria-label="Claude da Anthropic">
+                        <div class="ai-balloon">
+                            <div class="balloon-sphere liquid-glass-strong" aria-hidden="true">🧠</div>
+                            <div class="balloon-tooltip liquid-glass-strong"><h4>Claude (Anthropic)</h4><p>IA avançada para raciocínio profundo, análise técnica e revisão de código</p><span class="balloon-link-text">claude.ai →</span></div>
+                            <div class="balloon-string" aria-hidden="true"></div>
+                        </div>
+                    </a>
+                    <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer" class="ai-balloon-link" style="--balloon-color:#4285f4;--balloon-x:30%;--balloon-y:10%;--balloon-delay:0.5s" aria-label="Gemini do Google">
+                        <div class="ai-balloon">
+                            <div class="balloon-sphere liquid-glass-strong" aria-hidden="true">✨</div>
+                            <div class="balloon-tooltip liquid-glass-strong"><h4>Gemini (Google)</h4><p>IA multimodal do Google integrada ao Workspace</p><span class="balloon-link-text">gemini.google.com →</span></div>
+                            <div class="balloon-string" aria-hidden="true"></div>
+                        </div>
+                    </a>
+                    <a href="https://grok.com" target="_blank" rel="noopener noreferrer" class="ai-balloon-link" style="--balloon-color:#ff4500;--balloon-x:52%;--balloon-y:20%;--balloon-delay:1s" aria-label="Grok da xAI">
+                        <div class="ai-balloon">
+                            <div class="balloon-sphere liquid-glass-strong" aria-hidden="true">⚡</div>
+                            <div class="balloon-tooltip liquid-glass-strong"><h4>Grok (xAI)</h4><p>IA da xAI com acesso a informações em tempo real</p><span class="balloon-link-text">grok.com →</span></div>
+                            <div class="balloon-string" aria-hidden="true"></div>
+                        </div>
+                    </a>
+                    <a href="https://chat.openai.com" target="_blank" rel="noopener noreferrer" class="ai-balloon-link" style="--balloon-color:#10a37f;--balloon-x:73%;--balloon-y:12%;--balloon-delay:1.5s" aria-label="ChatGPT da OpenAI">
+                        <div class="ai-balloon">
+                            <div class="balloon-sphere liquid-glass-strong" aria-hidden="true">💬</div>
+                            <div class="balloon-tooltip liquid-glass-strong"><h4>ChatGPT (OpenAI)</h4><p>IA conversacional para escrita, código e análise geral</p><span class="balloon-link-text">chat.openai.com →</span></div>
+                            <div class="balloon-string" aria-hidden="true"></div>
+                        </div>
+                    </a>
+                    <a href="https://perplexity.ai" target="_blank" rel="noopener noreferrer" class="ai-balloon-link" style="--balloon-color:#1fb8cd;--balloon-x:88%;--balloon-y:18%;--balloon-delay:2s" aria-label="Perplexity">
+                        <div class="ai-balloon">
+                            <div class="balloon-sphere liquid-glass-strong" aria-hidden="true">🔍</div>
+                            <div class="balloon-tooltip liquid-glass-strong"><h4>Perplexity</h4><p>Busca conversacional com fontes verificadas</p><span class="balloon-link-text">perplexity.ai →</span></div>
+                            <div class="balloon-string" aria-hidden="true"></div>
+                        </div>
+                    </a>
+                    <a href="https://mistral.ai" target="_blank" rel="noopener noreferrer" class="ai-balloon-link" style="--balloon-color:#ff7000;--balloon-x:20%;--balloon-y:55%;--balloon-delay:2.5s" aria-label="Mistral AI">
+                        <div class="ai-balloon">
+                            <div class="balloon-sphere liquid-glass-strong" aria-hidden="true">🔥</div>
+                            <div class="balloon-tooltip liquid-glass-strong"><h4>Mistral AI</h4><p>Modelos open-source de alta performance</p><span class="balloon-link-text">mistral.ai →</span></div>
+                            <div class="balloon-string" aria-hidden="true"></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section member-area" id="members" aria-labelledby="membersTitle">
+            <div class="section-content">
+                <h2 class="section-title" id="membersTitle">Área do <span class="text-gradient-brand">Aluno</span></h2>
+                <div class="member-grid">
+                    <div class="liquid-glass-card member-card">
+                        <div class="member-icon" aria-hidden="true">👤</div>
+                        <h3>Área do Visitante</h3>
+                        <p>Acesse conteúdo gratuito, webinars e materiais de prévia do MBA</p>
+                        <a href="https://aulas.devclub.com.br/comunidade" target="_blank" rel="noopener noreferrer" class="btn-secondary liquid-glass">Acessar como Visitante</a>
+                    </div>
+                    <div class="liquid-glass-card member-card featured">
+                        <div class="member-icon" aria-hidden="true">🎓</div>
+                        <h3>Área do Aluno</h3>
+                        <p>Acesso completo: aulas, projetos, mentorias, certificados e comunidade</p>
+                        <a href="https://aulas.devclub.com.br/comunidade" target="_blank" rel="noopener noreferrer" class="btn-primary">Inscrever-se Agora</a>
+                    </div>
+                    <div class="liquid-glass-card member-card">
+                        <div class="member-icon" aria-hidden="true">🏆</div>
+                        <h3>Área Premium</h3>
+                        <p>Mentoria 1:1, projetos reais com empresas, networking exclusivo</p>
+                        <a href="https://aulas.devclub.com.br/comunidade" target="_blank" rel="noopener noreferrer" class="btn-secondary liquid-glass">Saber Mais</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer liquid-glass-strong">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon" aria-hidden="true">⚡</span>
+                <span class="text-gradient-brand">DevClub MBA</span>
+            </div>
+            <p class="footer-tagline">A escola das profissões do futuro. +25 mil alunos transformados.</p>
+            <div class="footer-social">
+                <a href="https://wa.me/qr/card" target="_blank" rel="noopener noreferrer">📱 WhatsApp</a>
+                <a href="https://instagram.com/rodolfomorii" target="_blank" rel="noopener noreferrer">📷 Instagram</a>
+                <a href="https://youtube.com/@canaldevclub" target="_blank" rel="noopener noreferrer">▶️ YouTube</a>
+                <a href="https://linkedin.com/in/rodolfomori" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
+                <a href="https://discord.gg/devclub" target="_blank" rel="noopener noreferrer">🎮 Discord</a>
+            </div>
+            <div class="footer-sites">
+                <h4>Sites para Aprender Programação</h4>
+                <div class="sites-grid">
+                    <a href="https://www.freecodecamp.org" target="_blank" rel="noopener noreferrer">FreeCodeCamp</a>
+                    <a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>
+                    <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">W3Schools</a>
+                    <a href="https://stackoverflow.com" target="_blank" rel="noopener noreferrer">Stack Overflow</a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.codecademy.com" target="_blank" rel="noopener noreferrer">Codecademy</a>
+                    <a href="https://www.hackerrank.com" target="_blank" rel="noopener noreferrer">HackerRank</a>
+                    <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer">LeetCode</a>
+                    <a href="https://www.khanacademy.org/computing" target="_blank" rel="noopener noreferrer">Khan Academy</a>
+                    <a href="https://roadmap.sh" target="_blank" rel="noopener noreferrer">Roadmap.sh</a>
+                </div>
+            </div>
+            <p class="footer-copy">© 2026 DevClub MBA. Fundado por Rodolfo Mori. Contato: jeffersoncezar26@gmail.com</p>
+        </div>
+    </footer>
+
+    <div class="social-floating-box liquid-glass-strong" id="socialBox">
+        <button class="social-toggle" id="socialToggle" aria-expanded="false" aria-controls="socialLinks" aria-label="Abrir redes sociais">
+            <span aria-hidden="true">🔗</span>
+        </button>
+        <div class="social-links" id="socialLinks">
+            <a href="mailto:jeffersoncezar26@gmail.com" aria-label="Enviar e-mail"><span class="social-icon" aria-hidden="true">✉️</span></a>
+            <a href="https://wa.me/qr" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><span class="social-icon" aria-hidden="true">📱</span></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><span class="social-icon" aria-hidden="true">📷</span></a>
+            <a href="https://t.me" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><span class="social-icon" aria-hidden="true">✈️</span></a>
+        </div>
+    </div>
+
+    <div class="ai-bot-widget liquid-glass-strong" id="aiBotWidget">
+        <button class="ai-bot-toggle" id="aiBotToggle" aria-expanded="false" aria-controls="aiBotPanel" aria-label="Abrir assistente de IA">
+            <span class="ai-bot-icon" aria-hidden="true">🤖</span>
+        </button>
+        <div class="ai-bot-panel liquid-glass-strong" id="aiBotPanel" role="dialog" aria-modal="false" aria-labelledby="botPanelTitle">
+            <div class="ai-bot-header">
+                <h4 id="botPanelTitle">🤖 Assistente DevClub</h4>
+                <span class="ai-bot-badge">Gemini AI</span>
+            </div>
+            <div class="ai-bot-messages" id="botMessages" aria-live="polite">
+                <div class="bot-msg">Olá! Sou o assistente IA do DevClub MBA. Posso te ajudar com dúvidas sobre o curso, IA e programação. Pergunte algo!</div>
+            </div>
+            <div class="ai-bot-input-area">
+                <input type="text" id="botInput" placeholder="Digite sua pergunta..." class="bot-input" aria-label="Campo de pergunta">
+                <button id="botSend" class="bot-send" aria-label="Enviar pergunta">➤</button>
+            </div>
+            <p class="ai-bot-note">💡 IA gratuita com créditos diários • Alunos DevClub têm acesso premium</p>
+        </div>
+    </div>
+
+    <div class="ripple-overlay" id="rippleOverlay" aria-hidden="true"></div>
+
+    <noscript>
+        <div style="position:fixed;top:0;left:0;width:100%;height:100%;background:#020617;color:#e2e8f0;display:flex;align-items:center;justify-content:center;z-index:99999;font-family:sans-serif;text-align:center;padding:40px;">
+            <div>
+                <h1 style="color:#00E0FF;margin-bottom:16px;">⚡ DevClub MBA</h1>
+                <p style="font-size:1.2rem;margin-bottom:24px;">Este site utiliza JavaScript para oferecer a melhor experiência.</p>
+                <p style="color:#94a3b8;">Ative o JavaScript no seu navegador ou acesse diretamente:</p>
+                <a href="https://aulas.devclub.com.br/comunidade" style="color:#00FF94;font-size:1.1rem;display:inline-block;margin-top:16px;">aulas.devclub.com.br/comunidade →</a>
+            </div>
+        </div>
+    </noscript>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
